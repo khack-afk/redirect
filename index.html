@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Redirect Received</h2>
+
+<script>
+    document.body.innerHTML += "<p>URL:</p><pre>" 
+        + window.location.href + "</pre>";
+
+    // Show all query parameters
+    const params = new URLSearchParams(window.location.search);
+    let output = "";
+    params.forEach((value, key) => {
+        output += key + " = " + value + "\n";
+    });
+
+    document.body.innerHTML += "<p>Query Params:</p><pre>" + output + "</pre>";
+</script>
+
+</body>
+</html>
